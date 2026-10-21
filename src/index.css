@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font-family:'Instrument Sans',system-ui,sans-serif;color:#10211c;background:#fff}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em}
+.bubble{animation:rise 7s ease-in infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-120px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.bubble{animation:none;opacity:.5}html{scroll-behavior:auto}}
+:focus-visible{outline:3px solid #b7f35c;outline-offset:2px}
